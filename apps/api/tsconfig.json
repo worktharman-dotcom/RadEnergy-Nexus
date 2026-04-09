@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "src"
+  },
+  "include": ["src/**/*.ts"],
+  "references": [
+    { "path": "../../services/connectors" },
+    { "path": "../../services/intelligence" },
+    { "path": "../../packages/shared-types" }
+  ]
+}
